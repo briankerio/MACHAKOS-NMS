@@ -633,7 +633,8 @@ export function dataQuality(ws: Worksheet, d: SystemReport, g: Regs) {
   r += 1;
   const fields = [
     'Nature', 'Nature Detail', 'Alert Mode', 'Origin of Alert', 'Sub-County', 'Latitude', 'Patient Name', 'Age',
-    'Gender', 'Patient Contact', 'Next of Kin', 'Vitals', 'Pre-Hospital Management', 'Target Facility',
+    'Gender', 'Patient Contact', 'Next of Kin', 'Vitals',
+    'First Responder / Pre-Hospital Management', 'Target Facility',
     'Dispatcher', 'First Response (min)', 'Closure Reason',
   ];
   const top = r;
